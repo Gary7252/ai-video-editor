@@ -1,2 +1,23 @@
-# ai-video-editor
-Local AI automatic video editing toolset, including silence removal, auto subtitle synchronization and beat cut. Based on ffmpeg, librosa and whisper.
+# AI 全自动视频剪辑工具
+一套零基础可运行的 AI 视频自动化剪辑脚本
+
+## 功能
+✅ AI 自动检测静音，自动删除空白片段
+✅ AI 自动语音识别，生成精准同步字幕
+✅ AI 自动音乐鼓点检测，实现自动卡点剪辑
+✅ 字幕 100% 音画同步
+✅ 纯原声输出，无多余背景音乐
+
+## 支持
+- 中文 / 英文字幕自动识别
+- 720P 自动压缩
+- 自动时间轴矫正
+- 短视频风格自动化成片
+
+## 运行
+1. 安装依赖
+pip install -r requirements.txt
+
+2. 放入视频 test.mp4
+
+3. 运行任意脚本
